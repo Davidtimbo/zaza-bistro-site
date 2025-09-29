@@ -13,6 +13,10 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        display: ['Playfair Display', 'serif'],
+        sans: ['Inter', 'sans-serif'],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -46,6 +50,13 @@ export default {
         card: {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
+        },
+        tropical: {
+          blue: "hsl(var(--tropical-blue))",
+          green: "hsl(var(--tropical-green))",
+          orange: "hsl(var(--tropical-orange))",
+          coral: "hsl(var(--tropical-coral))",
+          cream: "hsl(var(--warm-cream))",
         },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
