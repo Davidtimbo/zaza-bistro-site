@@ -14,7 +14,7 @@ const Contact = () => {
       icon: Phone,
       title: "Telefone",
       info: "(21) 1234-5678",
-      subInfo: "WhatsApp disponível"
+      subInfo: "WhatsApp disponvel"
     },
     {
       icon: Clock,
